@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Templates — i.AI Product Guidelines</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="sidebar">
+    <div class="sidebar-nav">
+      <a href="index.html" class="nav-btn" title="Overview">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>
+        </svg>
+      </a>
+      <a href="templates.html" class="nav-btn active" title="Templates">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect width="18" height="7" x="3" y="3" rx="1"/><rect width="9" height="7" x="3" y="14" rx="1"/><rect width="5" height="7" x="16" y="14" rx="1"/>
+        </svg>
+      </a>
+      <a href="assets.html" class="nav-btn" title="Assets">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+        </svg>
+      </a>
+    </div>
+    <button class="nav-btn" id="theme-toggle" title="Toggle theme">
+      <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+      </svg>
+      <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+      </svg>
+    </button>
+  </nav>
+
+  <div class="page-wrapper">
+    <main>
+      <div class="content-container">
+
+        <!-- PAGE HEADER -->
+        <div class="page-header">
+          <h1>Templates</h1>
+          <p>Layouts, interaction patterns, and structural blueprints for building AI products. Use these as a starting point in your AI coding tool prompt.</p>
+        </div>
+
+        <!-- JUMP NAV -->
+        <nav class="jump-nav" aria-label="Jump to section">
+          <a href="#inspiration" class="jump-link">Inspiration</a>
+          <a href="#chat-interface" class="jump-link">Chat Interface</a>
+          <a href="#analytics-dashboard" class="jump-link">Analytics Dashboard</a>
+          <a href="#landing-page" class="jump-link">Landing Page</a>
+          <a href="#built-with" class="jump-link">Built With This System</a>
+        </nav>
+
+        <!-- INSPIRATION -->
+        <section id="inspiration" class="tpl-section">
+          <div class="section-strip">
+            <h2>Inspiration</h2>
+            <p>Six common patterns for AI-powered products. Each maps to a different use case — browse them to find the closest fit for your product brief.</p>
+          </div>
+
+          <div class="inspiration-grid">
+
+            <a href="#chat-interface" class="inspiration-card">
+              <div class="inspiration-thumb">
+                <!-- Chat mockup thumbnail -->
+                <svg viewBox="0 0 160 100" fill="none" aria-hidden="true">
+                  <rect x="0" y="0" width="36" height="100" fill="currentColor" opacity="0.06"/>
+                  <rect x="44" y="12" width="72" height="8" rx="4" fill="currentColor" opacity="0.12"/>
+                  <rect x="44" y="28" width="100" height="6" rx="3" fill="currentColor" opacity="0.07"/>
+                  <rect x="44" y="38" width="88" height="6" rx="3" fill="currentColor" opacity="0.07"/>
+                  <rect x="44" y="56" width="80" height="6" rx="3" fill="currentColor" opacity="0.12"/>
+                  <rect x="44" y="66" width="96" height="6" rx="3" fill="currentColor" opacity="0.07"/>
+                  <rect x="44" y="80" width="116" height="10" rx="5" fill="currentColor" opacity="0.06" stroke="currentColor" stroke-width="0.5" stroke-opacity="0.2"/>
+                </svg>
+              </div>
+              <div class="inspiration-body">
+                <div class="inspiration-header">
+                  <span class="inspiration-title">Chat Interface</span>
+                  <span class="inspiration-tag">Most used</span>
+                </div>
+                <p>Conversational AI for document Q&amp;A, policy analysis, and guided workflows.</p>
+              </div>
+            </a>
+
+            <a href="#analytics-dashboard" class="inspiration-card">
+              <div class="inspiration-thumb">
+                <!-- Dashboard mockup thumbnail -->
+                <svg viewBox="0 0 160 100" fill="none" aria-hidden="true">
+                  <rect x="0" y="0" width="36" height="100" fill="currentColor" opacity="0.06"/>
+                  <rect x="44" y="10" width="28" height="24" rx="3" fill="currentColor" opacity="0.1"/>
+                  <rect x="78" y="10" width="28" height="24" rx="3" fill="currentColor" opacity="0.1"/>
+                  <rect x="112" y="10" width="40" height="24" rx="3" fill="currentColor" opacity="0.1"/>
+                  <rect x="44" y="42" width="72" height="50" rx="3" fill="currentColor" opacity="0.06" stroke="currentColor" stroke-width="0.5" stroke-opacity="0.2"/>
+                  <rect x="122" y="42" width="30" height="22" rx="3" fill="currentColor" opacity="0.06" stroke="currentColor" stroke-width="0.5" stroke-opacity="0.2"/>
+                  <rect x="122" y="70" width="30" height="22" rx="3" fill="currentColor" opacity="0.06" stroke="currentColor" stroke-width="0.5" stroke-opacity="0.2"/>
+                  <rect x="52" y="52" width="4" height="30" rx="2" fill="currentColor" opacity="0.2"/>
+                  <rect x="60" y="62" width="4" height="20" rx="2" fill="currentColor" opacity="0.2"/>
+                  <rect x="68" y="56" width="4" height="26" rx="2" fill="currentColor" opacity="0.2"/>
+                  <rect x="76" y="64" width="4" height="18" rx="2" fill="currentColor" opacity="0.2"/>
+                  <rect x="84" y="58" width="4" height="24" rx="2" fill="currentColor" opacity="0.2"/>
+                  <rect x="92" y="68" width="4" height="14" rx="2" fill="currentColor" opacity="0.2"/>
+                  <rect x="100" y="54" width="4" height="28" rx="2" fill="currentColor" opacity="0.2"/>
+                </svg>
+              </div>
+              <div class="inspiration-body">
+                <div class="inspiration-header">
+                  <span class="inspiration-title">Analytics Dashboard</span>
+                </div>
+                <p>Metric cards, data visualisation, and reporting tools for internal teams.</p>
+              </div>
+            </a>
+
+            <a href="#landing-page" class="inspiration-card">
+              <div class="inspiration-thumb">
+                <!-- Landing page thumbnail -->
+                <svg viewBox="0 0 160 100" fill="none" aria-hidden="true">
+                  <rect x="0" y="0" width="160" height="14" fill="currentColor" opacity="0.06" stroke="currentColor" stroke-width="0.5" stroke-opacity="0.15"/>
+                  <rect x="44" y="24" width="72" height="10" rx="5" fill="currentColor" opacity="0.15"/>
+                  <rect x="60" y="38" width="40" height="5" rx="2.5" fill="currentColor" opacity="0.08"/>
+                  <rect x="56" y="48" width="16" height="10" rx="3" fill="currentColor" opacity="0.2"/>
+                  <rect x="78" y="48" width="28" height="10" rx="3" fill="currentColor" opacity="0.08"/>
+                  <rect x="10" y="66" width="40" height="26" rx="4" fill="currentColor" opacity="0.07" stroke="currentColor" stroke-width="0.5" stroke-opacity="0.2"/>
+                  <rect x="60" y="66" width="40" height="26" rx="4" fill="currentColor" opacity="0.07" stroke="currentColor" stroke-width="0.5" stroke-opacity="0.2"/>
+                  <rect x="110" y="66" width="40" height="26" rx="4" fill="currentColor" opacity="0.07" stroke="currentColor" stroke-width="0.5" stroke-opacity="0.2"/>
+                </svg>
+              </div>
+              <div class="inspiration-body">
+                <div class="inspiration-header">
+                  <span class="inspiration-title">Landing Page</span>
+                </div>
+                <p>Hero, feature cards, and CTA sections for product or service launch pages.</p>
+              </div>
+            </a>
+
+            <div class="inspiration-card inspiration-card--muted">
+              <div class="inspiration-thumb">
+                <!-- Document viewer thumbnail -->
+                <svg viewBox="0 0 160 100" fill="none" aria-hidden="true">
+                  <rect x="0" y="0" width="36" height="100" fill="currentColor" opacity="0.06"/>
+                  <rect x="44" y="8" width="70" height="84" rx="2" fill="currentColor" opacity="0.05" stroke="currentColor" stroke-width="0.5" stroke-opacity="0.2"/>
+                  <rect x="50" y="16" width="56" height="4" rx="2" fill="currentColor" opacity="0.15"/>
+                  <rect x="50" y="24" width="48" height="3" rx="1.5" fill="currentColor" opacity="0.08"/>
+                  <rect x="50" y="30" width="52" height="3" rx="1.5" fill="currentColor" opacity="0.08"/>
+                  <rect x="50" y="36" width="44" height="3" rx="1.5" fill="currentColor" opacity="0.08"/>
+                  <rect x="50" y="46" width="50" height="3" rx="1.5" fill="currentColor" opacity="0.08"/>
+                  <rect x="50" y="52" width="56" height="3" rx="1.5" fill="currentColor" opacity="0.08"/>
+                  <rect x="120" y="8" width="36" height="84" rx="2" fill="currentColor" opacity="0.05" stroke="currentColor" stroke-width="0.5" stroke-opacity="0.2"/>
+                  <rect x="124" y="16" width="28" height="4" rx="2" fill="currentColor" opacity="0.12"/>
+                  <rect x="124" y="24" width="22" height="3" rx="1.5" fill="currentColor" opacity="0.07"/>
+                  <rect x="124" y="30" width="26" height="3" rx="1.5" fill="currentColor" opacity="0.07"/>
+                </svg>
+              </div>
+              <div class="inspiration-body">
+                <div class="inspiration-header">
+                  <span class="inspiration-title">Document Viewer</span>
+                  <span class="inspiration-tag inspiration-tag--soon">Coming soon</span>
+                </div>
+                <p>Side-by-side document view with annotations, citations, and AI summaries.</p>
+              </div>
+            </div>
+
+            <div class="inspiration-card inspiration-card--muted">
+              <div class="inspiration-thumb">
+                <!-- Smart search thumbnail -->
+                <svg viewBox="0 0 160 100" fill="none" aria-hidden="true">
+                  <rect x="20" y="14" width="120" height="18" rx="9" fill="currentColor" opacity="0.07" stroke="currentColor" stroke-width="0.5" stroke-opacity="0.2"/>
+                  <circle cx="35" cy="23" r="5" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.2"/>
+                  <line x1="39" y1="27" x2="42" y2="30" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.2"/>
+                  <rect x="10" y="42" width="140" height="10" rx="3" fill="currentColor" opacity="0.07" stroke="currentColor" stroke-width="0.5" stroke-opacity="0.15"/>
+                  <rect x="14" y="45" width="60" height="4" rx="2" fill="currentColor" opacity="0.15"/>
+                  <rect x="10" y="58" width="140" height="10" rx="3" fill="currentColor" opacity="0.07" stroke="currentColor" stroke-width="0.5" stroke-opacity="0.15"/>
+                  <rect x="14" y="61" width="80" height="4" rx="2" fill="currentColor" opacity="0.12"/>
+                  <rect x="10" y="74" width="140" height="10" rx="3" fill="currentColor" opacity="0.07" stroke="currentColor" stroke-width="0.5" stroke-opacity="0.15"/>
+                  <rect x="14" y="77" width="48" height="4" rx="2" fill="currentColor" opacity="0.12"/>
+                </svg>
+              </div>
+              <div class="inspiration-body">
+                <div class="inspiration-header">
+                  <span class="inspiration-title">Smart Search</span>
+                  <span class="inspiration-tag inspiration-tag--soon">Coming soon</span>
+                </div>
+                <p>Semantic search with AI-powered filtering, facets, and ranked results.</p>
+              </div>
+            </div>
+
+            <div class="inspiration-card inspiration-card--muted">
+              <div class="inspiration-thumb">
+                <!-- Form/wizard thumbnail -->
+                <svg viewBox="0 0 160 100" fill="none" aria-hidden="true">
+                  <rect x="0" y="0" width="160" height="5" rx="0" fill="currentColor" opacity="0.06"/>
+                  <rect x="0" y="0" width="53" height="5" rx="0" fill="currentColor" opacity="0.25"/>
+                  <rect x="20" y="20" width="120" height="6" rx="3" fill="currentColor" opacity="0.15"/>
+                  <rect x="20" y="32" width="90" height="4" rx="2" fill="currentColor" opacity="0.08"/>
+                  <rect x="20" y="46" width="120" height="14" rx="3" fill="currentColor" opacity="0.06" stroke="currentColor" stroke-width="0.5" stroke-opacity="0.2"/>
+                  <rect x="20" y="66" width="56" height="14" rx="3" fill="currentColor" opacity="0.06" stroke="currentColor" stroke-width="0.5" stroke-opacity="0.2"/>
+                  <rect x="82" y="66" width="58" height="14" rx="3" fill="currentColor" opacity="0.2"/>
+                  <rect x="86" y="71" width="50" height="4" rx="2" fill="currentColor" opacity="0.4"/>
+                </svg>
+              </div>
+              <div class="inspiration-body">
+                <div class="inspiration-header">
+                  <span class="inspiration-title">Form &amp; Wizard</span>
+                  <span class="inspiration-tag inspiration-tag--soon">Coming soon</span>
+                </div>
+                <p>Multi-step guided forms with validation, progress tracking, and AI-assisted input.</p>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- CHAT INTERFACE -->
+        <section id="chat-interface" class="tpl-section">
+          <div class="section-strip">
+            <h2>Chat Interface</h2>
+            <p>The most versatile layout for AI products. A fixed sidebar holds conversation history while the main area handles the message thread and input.</p>
+          </div>
+
+          <div class="strip-group">
+            <div>
+              <h3>When to use</h3>
+              <p style="margin-top:8px">Best for document Q&amp;A, policy analysis, research assistance, and any interaction where the user asks questions and gets structured answers.</p>
+              <div class="guidance" style="margin-top:20px">
+                <div>
+                  <div class="guidance-heading">
+                    <span style="color:var(--fg)">Do</span>
+                  </div>
+                  <ul class="guidance-do">
+                    <li>Provide an empty state that explains what the AI can help with</li>
+                    <li>Use suggested prompts to guide first interactions</li>
+                    <li>Show citations and sources inline in AI responses</li>
+                    <li>Support conversation history in the sidebar</li>
+                  </ul>
+                </div>
+                <div>
+                  <div class="guidance-heading">
+                    <span style="color:var(--muted-fg)">Don't</span>
+                  </div>
+                  <ul class="guidance-dont">
+                    <li>Expose raw JSON or technical error messages to users</li>
+                    <li>Make users scroll back to find previous responses</li>
+                    <li>Use chat for forms with many required fields</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div>
+              <!-- Live preview mockup: Chat Interface -->
+              <div class="preview-frame" aria-label="Chat interface preview">
+                <div class="preview-chrome">
+                  <div class="preview-dots">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+                <div class="preview-body preview-chat">
+                  <div class="preview-chat-sidebar">
+                    <div class="preview-sidebar-label">History</div>
+                    <div class="preview-chat-thread active-thread">Policy review Q3</div>
+                    <div class="preview-chat-thread">NHS data brief</div>
+                    <div class="preview-chat-thread">Cabinet report</div>
+                  </div>
+                  <div class="preview-chat-main">
+                    <div class="preview-chat-messages">
+                      <div class="preview-msg preview-msg-user">
+                        <div class="preview-msg-bubble preview-msg-bubble--user">
+                          What are the key risks in section 4?
+                        </div>
+                      </div>
+                      <div class="preview-msg preview-msg-ai">
+                        <div class="preview-msg-avatar"></div>
+                        <div class="preview-msg-bubble">
+                          <div class="preview-msg-line" style="width:92%"></div>
+                          <div class="preview-msg-line" style="width:78%"></div>
+                          <div class="preview-msg-line" style="width:85%"></div>
+                          <div class="preview-msg-cite">Source: Section 4.2, pg 12</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="preview-chat-input">
+                      <div class="preview-input-bar">Ask a follow-up…</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="strip-group">
+            <div>
+              <h3>Key tokens</h3>
+              <p style="margin-top:8px">Reference these in your prompt to ensure the generated code matches the design system.</p>
+            </div>
+            <div class="token-list">
+              <div class="token-row">
+                <code>--primary</code>
+                <span>Interactive elements, active states, focus rings</span>
+              </div>
+              <div class="token-row">
+                <code>--sidebar-bg</code>
+                <span>Left panel background (conversation history)</span>
+              </div>
+              <div class="token-row">
+                <code>--card</code>
+                <span>AI message bubble background</span>
+              </div>
+              <div class="token-row">
+                <code>--muted-fg</code>
+                <span>Placeholder text, timestamps, source citations</span>
+              </div>
+              <div class="token-row">
+                <code>--font-mono</code>
+                <span>Code snippets in AI responses</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ANALYTICS DASHBOARD -->
+        <section id="analytics-dashboard" class="tpl-section">
+          <div class="section-strip">
+            <h2>Analytics Dashboard</h2>
+            <p>Data-dense layout with metric cards, charts, and filterable tables. Suited to internal tooling and reporting products.</p>
+          </div>
+
+          <div class="strip-group">
+            <div>
+              <h3>When to use</h3>
+              <p style="margin-top:8px">Use when your product's primary value is displaying, comparing, or drilling into data. Works well for team performance dashboards, service monitoring, and operational reporting.</p>
+              <div class="guidance" style="margin-top:20px">
+                <div>
+                  <div class="guidance-heading">
+                    <span style="color:var(--fg)">Do</span>
+                  </div>
+                  <ul class="guidance-do">
+                    <li>Lead with the 3–4 most important metrics at the top</li>
+                    <li>Use consistent number formatting (K, M, %) throughout</li>
+                    <li>Provide time range controls near every chart</li>
+                    <li>Add a plain-English summary for each key chart</li>
+                  </ul>
+                </div>
+                <div>
+                  <div class="guidance-heading">
+                    <span style="color:var(--muted-fg)">Don't</span>
+                  </div>
+                  <ul class="guidance-dont">
+                    <li>Use more than 5 colours in a single chart</li>
+                    <li>Place filters far from the data they affect</li>
+                    <li>Load all data upfront if it slows the initial render</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div>
+              <!-- Live preview mockup: Analytics Dashboard -->
+              <div class="preview-frame" aria-label="Analytics dashboard preview">
+                <div class="preview-chrome">
+                  <div class="preview-dots">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+                <div class="preview-body preview-dashboard">
+                  <div class="preview-dash-nav">
+                    <div class="preview-dash-logo"></div>
+                    <div class="preview-dash-navlinks">
+                      <span class="preview-dash-navlink active-navlink">Overview</span>
+                      <span class="preview-dash-navlink">Reports</span>
+                      <span class="preview-dash-navlink">Settings</span>
+                    </div>
+                  </div>
+                  <div class="preview-dash-body">
+                    <div class="preview-dash-metrics">
+                      <div class="preview-metric-card">
+                        <div class="preview-metric-label"></div>
+                        <div class="preview-metric-value"></div>
+                        <div class="preview-metric-delta positive"></div>
+                      </div>
+                      <div class="preview-metric-card">
+                        <div class="preview-metric-label"></div>
+                        <div class="preview-metric-value"></div>
+                        <div class="preview-metric-delta"></div>
+                      </div>
+                      <div class="preview-metric-card">
+                        <div class="preview-metric-label"></div>
+                        <div class="preview-metric-value"></div>
+                        <div class="preview-metric-delta positive"></div>
+                      </div>
+                    </div>
+                    <div class="preview-dash-charts">
+                      <div class="preview-chart-card">
+                        <div class="preview-chart-header"></div>
+                        <div class="preview-chart-bars">
+                          <div class="preview-bar" style="height:55%"></div>
+                          <div class="preview-bar" style="height:72%"></div>
+                          <div class="preview-bar" style="height:48%"></div>
+                          <div class="preview-bar" style="height:88%"></div>
+                          <div class="preview-bar" style="height:64%"></div>
+                          <div class="preview-bar" style="height:76%"></div>
+                          <div class="preview-bar preview-bar--active" style="height:92%"></div>
+                        </div>
+                      </div>
+                      <div class="preview-table-card">
+                        <div class="preview-table-header"></div>
+                        <div class="preview-table-row"></div>
+                        <div class="preview-table-row"></div>
+                        <div class="preview-table-row"></div>
+                        <div class="preview-table-row"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="strip-group">
+            <div>
+              <h3>Key tokens</h3>
+              <p style="margin-top:8px">Reference these in your prompt to ensure the generated code matches the design system.</p>
+            </div>
+            <div class="token-list">
+              <div class="token-row">
+                <code>--card</code>
+                <span>Metric card and chart panel backgrounds</span>
+              </div>
+              <div class="token-row">
+                <code>--border</code>
+                <span>Dividers between rows, chart grid lines</span>
+              </div>
+              <div class="token-row">
+                <code>--primary</code>
+                <span>Active bars, selected state, positive deltas</span>
+              </div>
+              <div class="token-row">
+                <code>--muted</code>
+                <span>Inactive bars, background fills, empty states</span>
+              </div>
+              <div class="token-row">
+                <code>--font-mono</code>
+                <span>Metric values and numeric data</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- LANDING PAGE -->
+        <section id="landing-page" class="tpl-section">
+          <div class="section-strip">
+            <h2>Landing Page</h2>
+            <p>Marketing and product-launch layout. Full-width header with feature cards and a clear call to action. Useful for public-facing tools or internal product launches.</p>
+          </div>
+
+          <div class="strip-group">
+            <div>
+              <h3>When to use</h3>
+              <p style="margin-top:8px">Use for product launches, onboarding pages, and anywhere you need to explain what a tool does before the user dives in. Also works well as an entry point to more complex products.</p>
+              <div class="guidance" style="margin-top:20px">
+                <div>
+                  <div class="guidance-heading">
+                    <span style="color:var(--fg)">Do</span>
+                  </div>
+                  <ul class="guidance-do">
+                    <li>State clearly what the product does in the hero headline</li>
+                    <li>Limit the hero to one primary CTA</li>
+                    <li>Use feature cards to answer "what can I do with this?"</li>
+                    <li>Include a real example or screenshot in the hero area</li>
+                  </ul>
+                </div>
+                <div>
+                  <div class="guidance-heading">
+                    <span style="color:var(--muted-fg)">Don't</span>
+                  </div>
+                  <ul class="guidance-dont">
+                    <li>Use vague hero copy ("Transforming the future of...")</li>
+                    <li>Hide the main CTA below the fold</li>
+                    <li>Include more than 6 feature cards in one row</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div>
+              <!-- Live preview mockup: Landing Page -->
+              <div class="preview-frame" aria-label="Landing page preview">
+                <div class="preview-chrome">
+                  <div class="preview-dots">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+                <div class="preview-body preview-landing">
+                  <div class="preview-landing-nav">
+                    <div class="preview-landing-logo"></div>
+                    <div class="preview-landing-cta"></div>
+                  </div>
+                  <div class="preview-landing-hero">
+                    <div class="preview-landing-badge"></div>
+                    <div class="preview-landing-headline"></div>
+                    <div class="preview-landing-sub"></div>
+                    <div class="preview-landing-btns">
+                      <div class="preview-landing-btn-primary"></div>
+                      <div class="preview-landing-btn-ghost"></div>
+                    </div>
+                  </div>
+                  <div class="preview-landing-cards">
+                    <div class="preview-landing-card">
+                      <div class="preview-landing-card-icon"></div>
+                      <div class="preview-landing-card-title"></div>
+                      <div class="preview-landing-card-text"></div>
+                    </div>
+                    <div class="preview-landing-card">
+                      <div class="preview-landing-card-icon"></div>
+                      <div class="preview-landing-card-title"></div>
+                      <div class="preview-landing-card-text"></div>
+                    </div>
+                    <div class="preview-landing-card">
+                      <div class="preview-landing-card-icon"></div>
+                      <div class="preview-landing-card-title"></div>
+                      <div class="preview-landing-card-text"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="strip-group">
+            <div>
+              <h3>Key tokens</h3>
+              <p style="margin-top:8px">Reference these in your prompt to ensure the generated code matches the design system.</p>
+            </div>
+            <div class="token-list">
+              <div class="token-row">
+                <code>--primary</code>
+                <span>Primary CTA button, hero badge, link colour</span>
+              </div>
+              <div class="token-row">
+                <code>--primary-10</code>
+                <span>Hero badge background, feature icon backgrounds</span>
+              </div>
+              <div class="token-row">
+                <code>--fg</code>
+                <span>Hero headline and section headings</span>
+              </div>
+              <div class="token-row">
+                <code>--muted-fg</code>
+                <span>Hero subheading and body copy</span>
+              </div>
+              <div class="token-row">
+                <code>--border</code>
+                <span>Nav underline, feature card borders</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- BUILT WITH THIS SYSTEM -->
+        <section id="built-with" class="tpl-section">
+          <div class="section-strip">
+            <h2>Built With This System</h2>
+            <p>Products the i.AI team has shipped using these templates. Use them as reference for what's possible.</p>
+          </div>
+
+          <div class="product-grid">
+
+            <div class="product-card">
+              <div class="product-thumb">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                </svg>
+              </div>
+              <div class="product-body">
+                <div class="product-header">
+                  <span class="product-title">Product One</span>
+                  <span class="status-badge status-live">Live</span>
+                </div>
+                <p class="product-desc">AI-powered document analysis tool for policy teams. Allows analysts to query 100-page reports in plain language.</p>
+                <div class="product-pattern">
+                  <span class="label">Template</span>
+                  <span class="value">Chat Interface</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-thumb">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/>
+                </svg>
+              </div>
+              <div class="product-body">
+                <div class="product-header">
+                  <span class="product-title">Product Two</span>
+                  <span class="status-badge status-dev">In Development</span>
+                </div>
+                <p class="product-desc">Internal performance dashboard surfacing real-time team metrics, KPIs, and weekly reports for senior leadership.</p>
+                <div class="product-pattern">
+                  <span class="label">Template</span>
+                  <span class="value">Analytics Dashboard</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-thumb">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+                </svg>
+              </div>
+              <div class="product-body">
+                <div class="product-header">
+                  <span class="product-title">Product Three</span>
+                  <span class="status-badge status-proto">Prototype</span>
+                </div>
+                <p class="product-desc">Citizen-facing service finder with AI-assisted search and guided onboarding for complex benefit applications.</p>
+                <div class="product-pattern">
+                  <span class="label">Template</span>
+                  <span class="value">Landing Page</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+      </div><!-- /content-container -->
+    </main>
+
+    <!-- FEEDBACK WIDGET -->
+    <div class="feedback-widget">
+      <div class="feedback-inner">
+        <div id="feedback-form">
+          <div class="feedback-row">
+            <div class="feedback-row-text">
+              <p>How is this page working for you?</p>
+              <p>Help the UCD team understand what's useful and what's missing.</p>
+            </div>
+            <div class="feedback-actions">
+              <button class="feedback-btn" id="btn-useful">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2h0a3.13 3.13 0 0 1 3 3.88Z"/>
+                </svg>
+                It's helpful
+              </button>
+              <button class="feedback-btn" id="btn-missing">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/>
+                </svg>
+                Something's missing
+              </button>
+              <button class="close-btn" id="btn-close-feedback" hidden title="Close">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m18 15-6-6-6 6"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="feedback-panel" id="feedback-panel" hidden>
+            <p class="feedback-question" id="feedback-question"></p>
+            <textarea class="feedback-textarea" id="feedback-comment" rows="3" placeholder=""></textarea>
+            <div class="feedback-footer">
+              <p>Responding on: <strong>Templates</strong></p>
+              <button class="btn-primary" id="btn-submit-feedback" disabled>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>
+                </svg>
+                Send feedback
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="feedback-thanks" id="feedback-thanks" hidden>
+          <div class="thanks-icon">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </div>
+          <div>
+            <p>Thanks for the feedback.</p>
+            <p>The UCD team reviews all responses and uses them to improve these guidelines.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /page-wrapper -->
+
+  <script src="main.js"></script>
+</body>
+</html>

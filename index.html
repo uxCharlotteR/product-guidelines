@@ -1,27 +1,351 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
-    <title>Creating products</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Build i.AI products easily</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-    <body>
+<body>
 
-        <header>
-            <h1 id="site-title"> Creating products</h1>
-            <nav>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="html.html">HTML</a></li>
-                    <li><a href="css.html">CSS</a></li>
-                    <li><a href="javascript.html">JavaScript</a></li>
-                </ul>
-            </nav>
-        </header>
-    
-        <main>
-            <h2>Creating iAI products</h2>
-        </main>
-    
-    </body>
+  <!-- SIDEBAR -->
+  <nav class="sidebar">
+    <div class="sidebar-nav">
+      <a href="index.html" class="nav-btn active" title="Overview">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>
+        </svg>
+      </a>
+      <a href="templates.html" class="nav-btn" title="Templates">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect width="18" height="7" x="3" y="3" rx="1"/><rect width="9" height="7" x="3" y="14" rx="1"/><rect width="5" height="7" x="16" y="14" rx="1"/>
+        </svg>
+      </a>
+      <a href="assets.html" class="nav-btn" title="Assets">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+        </svg>
+      </a>
+    </div>
+    <button class="nav-btn" id="theme-toggle" title="Toggle theme">
+      <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+      </svg>
+      <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+      </svg>
+    </button>
+  </nav>
+
+  <!-- PAGE -->
+  <div class="page-wrapper">
+    <main>
+      <div class="content-container">
+
+        <!-- HERO -->
+        <section class="hero">
+          <div class="hero-badge">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/>
+            </svg>
+            i.AI team guidance &amp; tools
+          </div>
+
+          <h1>Build i.AI products easily</h1>
+
+          <p>The UCD team has done the design groundwork so you can move quickly and with confidence. These starter prompts, patterns, and templates give you a ready-made foundation — so whatever you build is consistent and on-brand.</p>
+
+          <button class="accordion-trigger" id="why-trigger" aria-expanded="false" aria-controls="why-panel">
+            Why is this important?
+            <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m6 9 6 6 6-6"/>
+            </svg>
+          </button>
+
+          <div class="accordion-panel" id="why-panel" hidden>
+            <p class="accordion-heading">Building consistently and on-brand matters for three reasons:</p>
+            <div class="accordion-items">
+              <div class="accordion-item">
+                <span class="bullet" aria-hidden="true"></span>
+                <p><strong>Showcase the team's capability.</strong> i.AI products are a direct signal of what the team can produce. They should feel modern, purposeful, and distinctly AI-first — not like a standard government service. The goal is to demonstrate ambition, not just functionality.</p>
+              </div>
+              <div class="accordion-item">
+                <span class="bullet" aria-hidden="true"></span>
+                <p><strong>Trust without the Gov.uk aesthetic.</strong> These products need the authority that comes from being government-built — credibility, accessibility, and rigour — but with a visual identity that feels product-led rather than service-led. The foundations carry that quality without prescribing a look.</p>
+              </div>
+              <div class="accordion-item">
+                <span class="bullet" aria-hidden="true"></span>
+                <p><strong>Built to scale and be adopted.</strong> Tools often need to move beyond the original team — handed to another department, adapted for a different context, or extended by others. Keeping everything whitelabel means any team can take the foundation, apply their own brand, and ship without rebuilding from scratch.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- HOW TO GET STARTED -->
+        <section class="section">
+          <h2>How to Get Started</h2>
+          <div class="card-grid-3">
+            <div class="card">
+              <div class="step-num">1</div>
+              <h3>Browse inspiration</h3>
+              <p>Check the Templates page to see patterns like chat interfaces, dashboards, and search tools — and see how they've been applied in real products below.</p>
+            </div>
+            <div class="card">
+              <div class="step-num">2</div>
+              <h3>Copy the starter prompt</h3>
+              <p>Fill in the .md file below with your product idea, user, and core interaction. This becomes your brief to an AI coding tool like Replit Agent or Cursor.</p>
+            </div>
+            <div class="card">
+              <div class="step-num">3</div>
+              <h3>Generate &amp; iterate</h3>
+              <p>Paste your completed .md into an AI coding assistant. Expect a working prototype quickly. Iterate by asking for changes in plain language.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- STARTER PROMPT -->
+        <section class="section">
+          <div class="section-header-row">
+            <h2>Starter Prompt</h2>
+            <a href="templates.html" class="section-link">
+              More templates
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+          <p>Copy this file, fill in the brackets, and paste it into your AI coding tool as your first prompt.</p>
+
+          <div class="code-block">
+            <div class="code-block-header">
+              <div class="code-block-label">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/>
+                </svg>
+                <span>product-prototype-brief.md</span>
+              </div>
+              <button class="copy-btn" id="copy-prompt-btn">
+                <svg class="icon-copy" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+                </svg>
+                <svg class="icon-check" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none">
+                  <path d="M20 6 9 17l-5-5"/>
+                </svg>
+                <span class="copy-label">Copy .md</span>
+              </button>
+            </div>
+            <div class="code-block-body">
+              <pre id="starter-prompt-text"></pre>
+            </div>
+          </div>
+        </section>
+
+        <!-- APPLIED IN PRACTICE -->
+        <section class="section">
+          <h2>Applied in Practice</h2>
+          <p style="margin-bottom:24px">Recent products built using these templates. Use them as reference for what's possible.</p>
+          <div class="product-grid">
+
+            <div class="product-card">
+              <div class="product-thumb">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                </svg>
+              </div>
+              <div class="product-body">
+                <div class="product-header">
+                  <span class="product-title">Product One</span>
+                  <span class="status-badge status-live">Live</span>
+                </div>
+                <p class="product-desc">AI-powered document analysis tool for policy teams. Built on the chat interface template.</p>
+                <div class="product-pattern">
+                  <span class="label">Based on</span>
+                  <span class="value">Chat Interface</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-thumb">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/>
+                </svg>
+              </div>
+              <div class="product-body">
+                <div class="product-header">
+                  <span class="product-title">Product Two</span>
+                  <span class="status-badge status-dev">In Development</span>
+                </div>
+                <p class="product-desc">Internal performance dashboard with real-time metrics and team reporting.</p>
+                <div class="product-pattern">
+                  <span class="label">Based on</span>
+                  <span class="value">Analytics Dashboard</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-thumb">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+                </svg>
+              </div>
+              <div class="product-body">
+                <div class="product-header">
+                  <span class="product-title">Product Three</span>
+                  <span class="status-badge status-proto">Prototype</span>
+                </div>
+                <p class="product-desc">Citizen-facing service finder with AI-assisted search and guided workflows.</p>
+                <div class="product-pattern">
+                  <span class="label">Based on</span>
+                  <span class="value">Smart Search</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- WHITELABEL PRINCIPLES -->
+        <section class="principles-section">
+          <h2 style="margin-bottom:24px">Whitelabel Principles</h2>
+          <div class="principles-grid">
+
+            <div class="principle">
+              <svg class="principle-svg" viewBox="0 0 100 60" fill="none" aria-hidden="true">
+                <path d="M 10,5 L 90,5 L 90,55 L 10,55 L 10,5 L 90,30 L 10,30 L 90,5 L 90,42 L 22,42 L 22,50 L 70,50"
+                  stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                  style="opacity:0.07"/>
+                <path d="M 10,5 L 90,5 L 90,55 L 10,55 L 10,5 L 90,30 L 10,30 L 90,5 L 90,42 L 22,42 L 22,50 L 70,50"
+                  stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                  pathLength="1" class="principle-draw principle-draw-1"
+                  style="color:var(--primary)"/>
+              </svg>
+              <h3>Brand-Neutral Foundation</h3>
+              <p>Every component is designed without inherent brand identity. Colours, typography, and visual elements can be swapped to match any partner's brand guidelines seamlessly.</p>
+            </div>
+
+            <div class="principle">
+              <svg class="principle-svg" viewBox="0 0 100 60" fill="none" aria-hidden="true">
+                <path d="M 5,30 L 95,30 L 95,46 L 5,46 L 5,30 L 18,30 L 18,19 L 31,19 L 31,25 L 44,25 L 44,19 L 57,19 L 57,25 L 70,25 L 70,19 L 83,19 L 83,25 L 95,25"
+                  stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                  style="opacity:0.07"/>
+                <path d="M 5,30 L 95,30 L 95,46 L 5,46 L 5,30 L 18,30 L 18,19 L 31,19 L 31,25 L 44,25 L 44,19 L 57,19 L 57,25 L 70,25 L 70,19 L 83,19 L 83,25 L 95,25"
+                  stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                  pathLength="1" class="principle-draw principle-draw-2"
+                  style="color:var(--primary)"/>
+              </svg>
+              <h3>Consistent Quality</h3>
+              <p>Regardless of branding, every product maintains the same level of polish, accessibility, and user experience. The structural quality is never compromised.</p>
+            </div>
+
+            <div class="principle">
+              <svg class="principle-svg" viewBox="0 0 100 60" fill="none" aria-hidden="true">
+                <path d="M 42,3 L 58,3 L 58,18 L 42,18 L 42,3 L 50,18 L 26,36 L 14,36 L 14,55 L 40,55 L 40,36 L 26,36 L 50,18 L 74,36 L 60,36 L 60,55 L 86,55 L 86,36 L 74,36"
+                  stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                  style="opacity:0.07"/>
+                <path d="M 42,3 L 58,3 L 58,18 L 42,18 L 42,3 L 50,18 L 26,36 L 14,36 L 14,55 L 40,55 L 40,36 L 26,36 L 50,18 L 74,36 L 60,36 L 60,55 L 86,55 L 86,36 L 74,36"
+                  stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                  pathLength="1" class="principle-draw principle-draw-3"
+                  style="color:var(--primary)"/>
+              </svg>
+              <h3>Flexible Architecture</h3>
+              <p>Layouts and components are built with CSS custom properties and token-based theming, making it straightforward to adapt the look and feel without modifying component logic.</p>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- FOR DEVELOPERS & DESIGNERS -->
+        <section class="dev-section">
+          <div class="dev-label">
+            <div class="dev-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <p>For developers &amp; designers</p>
+          </div>
+          <h2>Assets &amp; Design System</h2>
+          <p>Building a production product from scratch? The Assets section documents the full design system — components, typography, colour tokens, layout patterns, and spacing reference.</p>
+          <a href="assets.html" class="btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+            </svg>
+            View Assets &amp; Design System
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+            </svg>
+          </a>
+        </section>
+
+      </div><!-- /content-container -->
+    </main>
+
+    <!-- FEEDBACK WIDGET -->
+    <div class="feedback-widget">
+      <div class="feedback-inner">
+        <div id="feedback-form">
+          <div class="feedback-row">
+            <div class="feedback-row-text">
+              <p>How is this page working for you?</p>
+              <p>Help the UCD team understand what's useful and what's missing.</p>
+            </div>
+            <div class="feedback-actions">
+              <button class="feedback-btn" id="btn-useful">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2h0a3.13 3.13 0 0 1 3 3.88Z"/>
+                </svg>
+                It's helpful
+              </button>
+              <button class="feedback-btn" id="btn-missing">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/>
+                </svg>
+                Something's missing
+              </button>
+              <button class="close-btn" id="btn-close-feedback" hidden title="Close">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m18 15-6-6-6 6"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="feedback-panel" id="feedback-panel" hidden>
+            <p class="feedback-question" id="feedback-question"></p>
+            <textarea class="feedback-textarea" id="feedback-comment" rows="3" placeholder=""></textarea>
+            <div class="feedback-footer">
+              <p>Responding on: <strong>Overview</strong></p>
+              <button class="btn-primary" id="btn-submit-feedback" disabled>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>
+                </svg>
+                Send feedback
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="feedback-thanks" id="feedback-thanks" hidden>
+          <div class="thanks-icon">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </div>
+          <div>
+            <p>Thanks for the feedback.</p>
+            <p>The UCD team reviews all responses and uses them to improve these guidelines.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /page-wrapper -->
+
+  <script src="main.js"></script>
+</body>
 </html>

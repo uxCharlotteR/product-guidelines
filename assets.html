@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assets — i.AI Product Guidelines</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="sidebar">
+    <div class="sidebar-nav">
+      <a href="index.html" class="nav-btn" title="Overview">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>
+        </svg>
+      </a>
+      <a href="templates.html" class="nav-btn" title="Templates">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect width="18" height="7" x="3" y="3" rx="1"/><rect width="9" height="7" x="3" y="14" rx="1"/><rect width="5" height="7" x="16" y="14" rx="1"/>
+        </svg>
+      </a>
+      <a href="assets.html" class="nav-btn active" title="Assets">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+        </svg>
+      </a>
+    </div>
+    <button class="nav-btn" id="theme-toggle" title="Toggle theme">
+      <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+      </svg>
+      <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+      </svg>
+    </button>
+  </nav>
+
+  <div class="page-wrapper">
+    <main>
+      <div class="content-container">
+
+        <!-- PAGE HEADER -->
+        <div class="page-header">
+          <h1>Assets</h1>
+          <p>The complete design system reference. Components, typography, colour tokens, layout patterns, and spacing — everything you need to build consistent i.AI products.</p>
+        </div>
+
+        <!-- JUMP NAV -->
+        <nav class="jump-nav" aria-label="Jump to section">
+          <a href="#components" class="jump-link">Components</a>
+          <a href="#typography" class="jump-link">Typography</a>
+          <a href="#colours" class="jump-link">Colours</a>
+          <a href="#layout" class="jump-link">Layout</a>
+          <a href="#spacing" class="jump-link">Spacing</a>
+        </nav>
+
+        <!-- COMPONENTS -->
+        <section id="components" class="tpl-section">
+          <div class="section-strip">
+            <h2>Components</h2>
+            <p>Core UI components used across all templates. Each maps to a CSS class in the design system.</p>
+          </div>
+
+          <!-- Buttons -->
+          <div class="strip-group">
+            <div>
+              <h3>Buttons</h3>
+              <p style="margin-top:8px">Use <code>.btn</code> for secondary actions and <code>.btn-primary</code> for the most important action on the page. Limit one primary button per view.</p>
+            </div>
+            <div>
+              <div class="component-demo">
+                <div class="demo-row">
+                  <button class="btn-primary demo-btn">Primary action</button>
+                  <button class="btn demo-btn">Secondary action</button>
+                  <button class="btn demo-btn" disabled style="opacity:0.4;cursor:not-allowed">Disabled</button>
+                </div>
+                <div class="demo-row">
+                  <button class="btn demo-btn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                    </svg>
+                    With icon
+                  </button>
+                  <button class="btn demo-btn">
+                    View all
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <div class="demo-tokens">
+                <code>.btn-primary</code>
+                <code>.btn</code>
+              </div>
+            </div>
+          </div>
+
+          <!-- Badges -->
+          <div class="strip-group">
+            <div>
+              <h3>Badges</h3>
+              <p style="margin-top:8px">Small inline labels for status, tags, and categorisation. The primary variant uses <code>--primary-10</code> background.</p>
+            </div>
+            <div>
+              <div class="component-demo">
+                <div class="demo-row">
+                  <span class="badge badge--primary">i.AI</span>
+                  <span class="badge badge--default">Draft</span>
+                  <span class="badge badge--muted">Archived</span>
+                  <span class="status-badge status-live">Live</span>
+                  <span class="status-badge status-dev">In Development</span>
+                  <span class="status-badge status-proto">Prototype</span>
+                </div>
+              </div>
+              <div class="demo-tokens">
+                <code>.badge--primary</code>
+                <code>.badge--default</code>
+                <code>.status-live</code>
+              </div>
+            </div>
+          </div>
+
+          <!-- Inputs -->
+          <div class="strip-group">
+            <div>
+              <h3>Inputs</h3>
+              <p style="margin-top:8px">Text inputs and textareas. Focus state uses a <code>2px var(--primary)</code> outline. Always pair with a visible label.</p>
+            </div>
+            <div>
+              <div class="component-demo" style="flex-direction:column;gap:12px">
+                <div style="display:flex;flex-direction:column;gap:4px">
+                  <label class="input-label" for="demo-input">Label</label>
+                  <input class="input" id="demo-input" type="text" placeholder="Placeholder text…" />
+                </div>
+                <div style="display:flex;flex-direction:column;gap:4px">
+                  <label class="input-label" for="demo-textarea">Description</label>
+                  <textarea class="input" id="demo-textarea" rows="3" placeholder="Enter a description…"></textarea>
+                </div>
+                <div style="display:flex;flex-direction:column;gap:4px">
+                  <label class="input-label">Search</label>
+                  <div class="input-with-icon">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+                    </svg>
+                    <input class="input input--icon" type="text" placeholder="Search…" />
+                  </div>
+                </div>
+              </div>
+              <div class="demo-tokens">
+                <code>.input</code>
+                <code>.input-label</code>
+                <code>.input-with-icon</code>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="strip-group">
+            <div>
+              <h3>Cards</h3>
+              <p style="margin-top:8px">Containers for grouped content. Use <code>.card</code> for inert display content and <code>.product-card</code> for richer multi-section layouts.</p>
+            </div>
+            <div>
+              <div class="component-demo" style="display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start">
+                <div class="card">
+                  <h3 style="margin-bottom:6px">Card heading</h3>
+                  <p>Supporting detail text that explains the card content and provides context for the user.</p>
+                </div>
+                <div class="card" style="background:var(--primary-10);border-color:transparent">
+                  <h3 style="margin-bottom:6px;color:var(--primary)">Highlighted card</h3>
+                  <p style="color:var(--fg)">Use <code>--primary-10</code> background for featured or callout cards.</p>
+                </div>
+              </div>
+              <div class="demo-tokens">
+                <code>.card</code>
+                <code>--card</code>
+                <code>--border</code>
+              </div>
+            </div>
+          </div>
+
+          <!-- Action patterns -->
+          <div class="strip-group">
+            <div>
+              <h3>Action patterns</h3>
+              <p style="margin-top:8px">Recurring interaction patterns — copy buttons, feedback triggers, and inline links used throughout the system.</p>
+            </div>
+            <div>
+              <div class="component-demo" style="flex-direction:column;gap:16px">
+                <div class="demo-row">
+                  <button class="copy-btn" id="assets-copy-btn" data-copy="var(--primary)">
+                    <svg class="icon-copy" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+                    </svg>
+                    <svg class="icon-check" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none">
+                      <path d="M20 6 9 17l-5-5"/>
+                    </svg>
+                    <span class="copy-label">Copy token</span>
+                  </button>
+                  <a href="#" class="section-link" onclick="return false">
+                    View more
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                    </svg>
+                  </a>
+                </div>
+                <div class="demo-row">
+                  <button class="feedback-btn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2h0a3.13 3.13 0 0 1 3 3.88Z"/>
+                    </svg>
+                    Feedback
+                  </button>
+                  <button class="feedback-btn active">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2h0a3.13 3.13 0 0 1 3 3.88Z"/>
+                    </svg>
+                    Active state
+                  </button>
+                </div>
+              </div>
+              <div class="demo-tokens">
+                <code>.copy-btn</code>
+                <code>.feedback-btn</code>
+                <code>.section-link</code>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TYPOGRAPHY -->
+        <section id="typography" class="tpl-section">
+          <div class="section-strip">
+            <h2>Typography</h2>
+            <p>Three typefaces — each with a specific role. Stick to these combinations for visual consistency across all products.</p>
+          </div>
+
+          <!-- Type scale -->
+          <div class="strip-group">
+            <div>
+              <h3>Type scale</h3>
+              <p style="margin-top:8px">Heading sizes are set in relative units and clamp at viewport edges. Body text uses <code>var(--font-body)</code> (Inter) at 0.875rem.</p>
+            </div>
+            <div class="type-scale">
+              <div class="type-row">
+                <div class="type-row-meta">
+                  <span class="type-tag">h1</span>
+                  <span class="type-size">clamp(2.5rem→3rem)</span>
+                </div>
+                <div class="type-specimen" style="font-size:clamp(2rem,4vw,2.5rem);font-weight:700;letter-spacing:-0.025em;line-height:1.1">Page heading</div>
+              </div>
+              <div class="type-row">
+                <div class="type-row-meta">
+                  <span class="type-tag">h2</span>
+                  <span class="type-size">1.25rem / 600</span>
+                </div>
+                <div class="type-specimen" style="font-size:1.25rem;font-weight:600;letter-spacing:-0.015em">Section heading</div>
+              </div>
+              <div class="type-row">
+                <div class="type-row-meta">
+                  <span class="type-tag">h3</span>
+                  <span class="type-size">0.875rem / 600</span>
+                </div>
+                <div class="type-specimen" style="font-size:0.875rem;font-weight:600">Card heading</div>
+              </div>
+              <div class="type-row">
+                <div class="type-row-meta">
+                  <span class="type-tag">body</span>
+                  <span class="type-size">0.875rem / 400</span>
+                </div>
+                <div class="type-specimen" style="font-size:0.875rem;font-family:var(--font-body);color:var(--muted-fg);font-weight:400">Body text for descriptions and supporting copy.</div>
+              </div>
+              <div class="type-row">
+                <div class="type-row-meta">
+                  <span class="type-tag">large body</span>
+                  <span class="type-size">1.125rem / 400</span>
+                </div>
+                <div class="type-specimen" style="font-size:1.125rem;font-family:var(--font-body);color:var(--muted-fg);font-weight:400">Intro paragraphs and lead text.</div>
+              </div>
+              <div class="type-row">
+                <div class="type-row-meta">
+                  <span class="type-tag">label</span>
+                  <span class="type-size">0.75rem / 500</span>
+                </div>
+                <div class="type-specimen" style="font-size:0.75rem;font-weight:500;color:var(--muted-fg)">Labels, captions, metadata</div>
+              </div>
+              <div class="type-row">
+                <div class="type-row-meta">
+                  <span class="type-tag">mono</span>
+                  <span class="type-size">0.8125rem / 400</span>
+                </div>
+                <div class="type-specimen" style="font-size:0.8125rem;font-family:var(--font-mono)">const value = token;</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Typefaces -->
+          <div class="strip-group">
+            <div>
+              <h3>Typefaces</h3>
+              <p style="margin-top:8px">Three font families, each with a defined role. Do not substitute or mix in additional typefaces.</p>
+            </div>
+            <div class="font-stack">
+              <div class="font-card">
+                <div class="font-specimen" style="font-family:var(--font-sans);font-size:2.5rem;font-weight:700;letter-spacing:-0.02em;line-height:1">Aa</div>
+                <div class="font-meta">
+                  <span class="font-name">Plus Jakarta Sans</span>
+                  <span class="font-role">var(--font-sans) — headings, UI labels, navigation</span>
+                  <div class="font-weights">
+                    <span style="font-weight:300">Light</span>
+                    <span style="font-weight:400">Regular</span>
+                    <span style="font-weight:600">Semibold</span>
+                    <span style="font-weight:700">Bold</span>
+                    <span style="font-weight:800">ExtraBold</span>
+                  </div>
+                </div>
+              </div>
+              <div class="font-card">
+                <div class="font-specimen" style="font-family:var(--font-body);font-size:2.5rem;font-weight:400;letter-spacing:-0.01em;line-height:1">Aa</div>
+                <div class="font-meta">
+                  <span class="font-name">Inter</span>
+                  <span class="font-role">var(--font-body) — body text, descriptions, long-form</span>
+                  <div class="font-weights">
+                    <span style="font-family:var(--font-body);font-weight:300">Light</span>
+                    <span style="font-family:var(--font-body);font-weight:400">Regular</span>
+                    <span style="font-family:var(--font-body);font-weight:500">Medium</span>
+                    <span style="font-family:var(--font-body);font-weight:600">Semibold</span>
+                  </div>
+                </div>
+              </div>
+              <div class="font-card">
+                <div class="font-specimen" style="font-family:var(--font-mono);font-size:2rem;font-weight:400;line-height:1">Aa</div>
+                <div class="font-meta">
+                  <span class="font-name">JetBrains Mono</span>
+                  <span class="font-role">var(--font-mono) — code, tokens, numeric data</span>
+                  <div class="font-weights">
+                    <span style="font-family:var(--font-mono);font-weight:400">Regular</span>
+                    <span style="font-family:var(--font-mono);font-weight:500">Medium</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- COLOURS -->
+        <section id="colours" class="tpl-section">
+          <div class="section-strip">
+            <h2>Colours</h2>
+            <p>All colour values are CSS custom properties. Swap the token values to apply any brand identity — the component hierarchy stays intact.</p>
+          </div>
+
+          <!-- Brand colour -->
+          <div class="strip-group">
+            <div>
+              <h3>Brand colour</h3>
+              <p style="margin-top:8px">The primary colour is used for interactive elements, active states, and highlights. It adapts automatically to dark mode via the same token.</p>
+            </div>
+            <div>
+              <div class="colour-block-large">
+                <div class="colour-swatch-large" style="background:var(--primary)"></div>
+                <div class="colour-swatch-large colour-swatch-tint" style="background:var(--primary-10)">
+                  <span>10% tint</span>
+                </div>
+              </div>
+              <div class="colour-token-row">
+                <button class="colour-token-btn" data-copy="hsl(325, 57%, 62%)" title="Copy value">
+                  <span class="colour-dot" style="background:var(--primary)"></span>
+                  <code>--primary</code>
+                  <span class="colour-value">hsl(325, 57%, 62%)</span>
+                  <svg class="icon-copy" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+                  </svg>
+                </button>
+                <button class="colour-token-btn" data-copy="hsla(325, 57%, 62%, 0.10)" title="Copy value">
+                  <span class="colour-dot" style="background:var(--primary-10);border:1px solid var(--border)"></span>
+                  <code>--primary-10</code>
+                  <span class="colour-value">hsla(325, 57%, 62%, 0.10)</span>
+                  <svg class="icon-copy" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Semantic colours -->
+          <div class="strip-group">
+            <div>
+              <h3>Semantic tokens</h3>
+              <p style="margin-top:8px">Functional tokens that map to specific roles. These automatically switch values in dark mode — never hardcode hex values.</p>
+            </div>
+            <div class="colour-token-grid">
+              <button class="colour-token-btn" data-copy="var(--bg)" title="Copy token">
+                <span class="colour-dot" style="background:var(--bg);border:1px solid var(--border)"></span>
+                <code>--bg</code>
+                <span class="colour-value">Page background</span>
+                <svg class="icon-copy" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+                </svg>
+              </button>
+              <button class="colour-token-btn" data-copy="var(--fg)" title="Copy token">
+                <span class="colour-dot" style="background:var(--fg)"></span>
+                <code>--fg</code>
+                <span class="colour-value">Primary text</span>
+                <svg class="icon-copy" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+                </svg>
+              </button>
+              <button class="colour-token-btn" data-copy="var(--card)" title="Copy token">
+                <span class="colour-dot" style="background:var(--card);border:1px solid var(--border)"></span>
+                <code>--card</code>
+                <span class="colour-value">Card / panel backgrounds</span>
+                <svg class="icon-copy" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+                </svg>
+              </button>
+              <button class="colour-token-btn" data-copy="var(--border)" title="Copy token">
+                <span class="colour-dot" style="background:var(--border)"></span>
+                <code>--border</code>
+                <span class="colour-value">Dividers, outlines</span>
+                <svg class="icon-copy" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+                </svg>
+              </button>
+              <button class="colour-token-btn" data-copy="var(--muted)" title="Copy token">
+                <span class="colour-dot" style="background:var(--muted)"></span>
+                <code>--muted</code>
+                <span class="colour-value">Hover fills, skeleton loaders</span>
+                <svg class="icon-copy" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+                </svg>
+              </button>
+              <button class="colour-token-btn" data-copy="var(--muted-fg)" title="Copy token">
+                <span class="colour-dot" style="background:var(--muted-fg)"></span>
+                <code>--muted-fg</code>
+                <span class="colour-value">Secondary text, placeholders</span>
+                <svg class="icon-copy" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+                </svg>
+              </button>
+              <button class="colour-token-btn" data-copy="var(--sidebar-bg)" title="Copy token">
+                <span class="colour-dot" style="background:var(--sidebar-bg);border:1px solid var(--border)"></span>
+                <code>--sidebar-bg</code>
+                <span class="colour-value">Sidebar, secondary panel</span>
+                <svg class="icon-copy" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- LAYOUT -->
+        <section id="layout" class="tpl-section">
+          <div class="section-strip">
+            <h2>Layout</h2>
+            <p>Structural patterns used across all templates. The sidebar is fixed; content scrolls in the page wrapper.</p>
+          </div>
+
+          <!-- Shell layout -->
+          <div class="strip-group">
+            <div>
+              <h3>Shell layout</h3>
+              <p style="margin-top:8px">All pages share the same structural shell. The fixed 56px sidebar holds navigation and the theme toggle. <code>.page-wrapper</code> has a matching left offset.</p>
+              <div class="layout-props" style="margin-top:16px">
+                <div class="layout-prop-row">
+                  <code>sidebar width</code><span>56px</span>
+                </div>
+                <div class="layout-prop-row">
+                  <code>sidebar position</code><span>fixed</span>
+                </div>
+                <div class="layout-prop-row">
+                  <code>page-wrapper offset</code><span>margin-left: 56px</span>
+                </div>
+                <div class="layout-prop-row">
+                  <code>content-container max-width</code><span>1024px</span>
+                </div>
+                <div class="layout-prop-row">
+                  <code>content-container padding</code><span>48px 24px</span>
+                </div>
+              </div>
+            </div>
+            <div>
+              <!-- Layout diagram -->
+              <div class="layout-diagram" aria-label="Page layout diagram">
+                <div class="layout-diag-sidebar">
+                  <div class="layout-diag-label">.sidebar<br><small>56px fixed</small></div>
+                </div>
+                <div class="layout-diag-main">
+                  <div class="layout-diag-topbar">
+                    <div class="layout-diag-label" style="font-size:0.6rem">.page-wrapper</div>
+                  </div>
+                  <div class="layout-diag-content">
+                    <div class="layout-diag-content-inner">
+                      <div class="layout-diag-label">.content-container<br><small>max-width: 1024px</small></div>
+                    </div>
+                  </div>
+                  <div class="layout-diag-footer">
+                    <div class="layout-diag-label" style="font-size:0.6rem">.feedback-widget</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Grid patterns -->
+          <div class="strip-group">
+            <div>
+              <h3>Grid patterns</h3>
+              <p style="margin-top:8px">Consistent grid classes used for cards and content areas. All collapse to single column at 768px.</p>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:16px">
+              <div>
+                <div class="grid-demo-label"><code>.card-grid-3</code> — 3 columns, 16px gap</div>
+                <div class="grid-demo grid-demo-3">
+                  <div class="grid-demo-cell"></div>
+                  <div class="grid-demo-cell"></div>
+                  <div class="grid-demo-cell"></div>
+                </div>
+              </div>
+              <div>
+                <div class="grid-demo-label"><code>.product-grid</code> — 3 columns, 20px gap</div>
+                <div class="grid-demo grid-demo-3" style="gap:20px">
+                  <div class="grid-demo-cell" style="height:56px"></div>
+                  <div class="grid-demo-cell" style="height:56px"></div>
+                  <div class="grid-demo-cell" style="height:56px"></div>
+                </div>
+              </div>
+              <div>
+                <div class="grid-demo-label"><code>.strip-group</code> — 2fr 3fr, 24px gap</div>
+                <div class="grid-demo" style="grid-template-columns:2fr 3fr;gap:24px">
+                  <div class="grid-demo-cell"></div>
+                  <div class="grid-demo-cell"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SPACING -->
+        <section id="spacing" class="tpl-section">
+          <div class="section-strip">
+            <h2>Spacing</h2>
+            <p>Spacing values follow a base-4 scale. Consistent spacing creates visual rhythm — stick to these values rather than arbitrary pixel amounts.</p>
+          </div>
+
+          <div class="strip-group cols-1">
+            <div class="spacing-scale">
+              <div class="spacing-row">
+                <div class="spacing-bar-cell">
+                  <div class="spacing-bar" style="width:4px;height:16px"></div>
+                </div>
+                <code>4px</code>
+                <span class="spacing-use">Gap between icon and label, nav item spacing</span>
+              </div>
+              <div class="spacing-row">
+                <div class="spacing-bar-cell">
+                  <div class="spacing-bar" style="width:8px;height:16px"></div>
+                </div>
+                <code>8px</code>
+                <span class="spacing-use">Inner padding for badges, tight list gaps</span>
+              </div>
+              <div class="spacing-row">
+                <div class="spacing-bar-cell">
+                  <div class="spacing-bar" style="width:12px;height:16px"></div>
+                </div>
+                <code>12px</code>
+                <span class="spacing-use">Button padding, card inner spacing</span>
+              </div>
+              <div class="spacing-row">
+                <div class="spacing-bar-cell">
+                  <div class="spacing-bar" style="width:16px;height:16px"></div>
+                </div>
+                <code>16px</code>
+                <span class="spacing-use">Card padding, grid gaps, section sub-items</span>
+              </div>
+              <div class="spacing-row">
+                <div class="spacing-bar-cell">
+                  <div class="spacing-bar" style="width:24px;height:16px"></div>
+                </div>
+                <code>24px</code>
+                <span class="spacing-use">Container padding, strip-group gaps</span>
+              </div>
+              <div class="spacing-row">
+                <div class="spacing-bar-cell">
+                  <div class="spacing-bar" style="width:32px;height:16px"></div>
+                </div>
+                <code>32px</code>
+                <span class="spacing-use">Section header bottom margin, feedback padding</span>
+              </div>
+              <div class="spacing-row">
+                <div class="spacing-bar-cell">
+                  <div class="spacing-bar" style="width:48px;height:16px"></div>
+                </div>
+                <code>48px</code>
+                <span class="spacing-use">Content container top/bottom padding</span>
+              </div>
+              <div class="spacing-row">
+                <div class="spacing-bar-cell">
+                  <div class="spacing-bar" style="width:64px;height:16px"></div>
+                </div>
+                <code>64px</code>
+                <span class="spacing-use">Between major sections, hero bottom margin</span>
+              </div>
+              <div class="spacing-row">
+                <div class="spacing-bar-cell">
+                  <div class="spacing-bar" style="width:80px;height:16px"></div>
+                </div>
+                <code>80px</code>
+                <span class="spacing-use">Between tpl-section blocks on inner pages</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div><!-- /content-container -->
+    </main>
+
+    <!-- FEEDBACK WIDGET -->
+    <div class="feedback-widget">
+      <div class="feedback-inner">
+        <div id="feedback-form">
+          <div class="feedback-row">
+            <div class="feedback-row-text">
+              <p>How is this page working for you?</p>
+              <p>Help the UCD team understand what's useful and what's missing.</p>
+            </div>
+            <div class="feedback-actions">
+              <button class="feedback-btn" id="btn-useful">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2h0a3.13 3.13 0 0 1 3 3.88Z"/>
+                </svg>
+                It's helpful
+              </button>
+              <button class="feedback-btn" id="btn-missing">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/>
+                </svg>
+                Something's missing
+              </button>
+              <button class="close-btn" id="btn-close-feedback" hidden title="Close">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m18 15-6-6-6 6"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="feedback-panel" id="feedback-panel" hidden>
+            <p class="feedback-question" id="feedback-question"></p>
+            <textarea class="feedback-textarea" id="feedback-comment" rows="3" placeholder=""></textarea>
+            <div class="feedback-footer">
+              <p>Responding on: <strong>Assets</strong></p>
+              <button class="btn-primary" id="btn-submit-feedback" disabled>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>
+                </svg>
+                Send feedback
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="feedback-thanks" id="feedback-thanks" hidden>
+          <div class="thanks-icon">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </div>
+          <div>
+            <p>Thanks for the feedback.</p>
+            <p>The UCD team reviews all responses and uses them to improve these guidelines.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /page-wrapper -->
+
+  <script src="main.js"></script>
+  <script src="assets.js"></script>
+</body>
+</html>
